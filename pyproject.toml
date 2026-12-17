@@ -1,0 +1,18 @@
+[project]
+name = "qpb4e"
+version = "0.1.0"
+description = "Python Quickstart - 4th Edition companion code repository"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.0",
+    "openpyxl>=3.1.0",
+    "requests>=2.0",
+    "beautifulsoup4>=4.12",
+    "sqlalchemy>=2.0",
+    "pymongo>=4.0",
+    "redis>=5.0",
+    "xmltodict>=0.13",
+    "jupyterlab>=4.0",
+]
