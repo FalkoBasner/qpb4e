@@ -7,11 +7,14 @@ This project uses [uv](https://docs.astral.sh/uv/) for Python and dependency man
 
 ### Prerequisites
 
-Install `uv` if you don't have it:
+`uv` is installed via [asdf](https://asdf-vm.com/). The required version is pinned in `.tool-versions`.
 
 ```bash
-brew install uv
+asdf plugin add uv
+asdf install
 ```
+
+`asdf install` reads `.tool-versions` and installs the pinned `uv` version.
 
 ### Getting started
 
